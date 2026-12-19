@@ -1,6 +1,6 @@
 # CaraCore-PDV - Loja e Releases
 
-**Versão anterior = tag `v3.2.12-free` (Latest), em manutenção de transição até 08/11/2026 e ainda a indicada para operar.** O PDV v4 está em pré-lançamento; a prévia pública de avaliação é `v4.0.0-candidato-20261031`, build de 31/10/2026 (commit `c343890`), que não é o download da loja. A `v4.0.0-rc6` e a `v4.0.0-rc5` ficam no histórico.
+**Versão atual = corte `v4.1.0`, publicada em 19/12/2026** — release de infraestrutura da linha v4, com instalador `.msi` e ZIP portátil para Windows x64 e `.tar.gz` para Linux x64; notas em `docs/release-notes/v4.1.0.md`. O lançamento oficial da linha foi a `v4.0.0`, em 08/11/2026. A `v3.2.12-free` é a versão anterior, com manutenção de transição encerrada em 08/11/2026; a prévia `v4.0.0-candidato-20261031` (31/10/2026) e as `v4.0.0-rc6`/`rc5` ficam no histórico.
 
 **Publicação de 15/10/2026:** corretiva de HTTP 405 e estorno/cancelamento, fonte `hotfix/3.2.12-free` commit `72ace488aed4ee91001c60cf40a3934ddfe8faf1`. 19/19 testes focados Java 25/H2 e CRC/estrutura dos ZIPs aprovados; hashes dos cinco assets remotos conferidos. Suíte completa, smoke portátil SQLite/health/navegador, execução Linux/macOS e homologação operacional completa seguem pendentes. Publicação estável/Latest autorizada explicitamente com essas ressalvas; não significa homologação completa. A 3.2.8 permanece no histórico. [Notas da corretiva](docs/wiki-release-v3-2-12-free.html).
 
@@ -45,9 +45,9 @@ A matriz de desenvolvimento fica no repositório **caracore-pdv**. Este reposit�
 
 | Campo | Valor |
 | ----- | ----- |
-| Versão anterior (download da loja) | `v3.2.12-free` (Free / balcão) · manutenção de transição até 08/11/2026 |
-| PDV v4 em pré-lançamento | prévia pública `v4.0.0-candidato-20261031` (build de 31/10/2026) — Windows x64 · ZIP sem Authenticode · **não é o download da loja** |
-| Histórico imediato | `v4.0.0-rc6` e `v4.0.0-rc5` — permanecem publicadas, não são a prévia atual |
+| Versão atual (download da loja) | `v4.1.0` — publicada em 19/12/2026 · canal `pdv-v4` · Windows x64 (.msi e ZIP) e Linux x64 (.tar.gz) |
+| Versão anterior | `v3.2.12-free` (Free / balcão) · manutenção de transição encerrada em 08/11/2026 |
+| Histórico | `v4.0.0` (lançamento oficial, 08/11/2026), prévia `v4.0.0-candidato-20261031` (31/10/2026, **não é o download da loja**) e RC6/RC5 — permanecem publicadas |
 | Publicação da versão anterior | 15/10/2026 |
 | Launcher Free | `iniciar-pdv.bat` (hífen) · navegador em `http://localhost:8080/login` |
 | Banco Free | `%APPDATA%\caracore\` (Windows) · `~/.caracore/` (Linux/macOS) |
@@ -74,7 +74,7 @@ A matriz de desenvolvimento fica no repositório **caracore-pdv**. Este reposit�
 
 Notas e download: <https://pdv.caracore.com.br/download.html#pre-release-v4> · registro: <https://pdv.caracore.com.br/release-notes/v4.0.0-candidato-c343890.md> · roteiro: <https://pdv.caracore.com.br/homologacao-v4.html>.
 
-O ZIP é unsigned; o hash detecta alterações, mas não autentica a identidade do publicador. Não desative SmartScreen, Defender nem antivírus. A homologação manual completa no Edge e com leitor físico ainda não foi concluída; a publicação foi autorizada com essa ressalva. T032 e a matriz M01–M11 foram medidos em `ff400efd`, não neste pacote; o SCA segue não medido e o cenário "banco 3.2.12 migrado" continua bloqueado. O Free 3.2.12 é o download principal da loja.
+O ZIP é unsigned; o hash detecta alterações, mas não autentica a identidade do publicador. Não desative SmartScreen, Defender nem antivírus. A homologação manual completa no Edge e com leitor físico ainda não foi concluída; a publicação foi autorizada com essa ressalva. T032 e a matriz M01–M11 foram medidos em `ff400efd`, não neste pacote; o SCA segue não medido e o cenário "banco 3.2.12 migrado" continua bloqueado. O download principal da loja é o corte v4.1.0; o Free 3.2.12 fica no histórico como versão anterior.
 
 A `v4.0.0-rc6` (`0c00b24b33b3c365fd1f24ec173bfa4e35bedf1946b2df4151035250780d5325`) e a `v4.0.0-rc5` (`d45d12d9fbf6e3923f69ddbbf6173ef2128be0341e30e75f038b7dc1f3ab6f81`) ficam no histórico.
 
@@ -113,7 +113,7 @@ A tag `v0.1.4` (MSI/EXE/ZIP) é o piloto Rust em <https://pdv-rust.caracore.com.
 
 ### Linha atual: `java_25`
 
-A vitrine em `docs/` segue a trilha Java 25 da matriz, com SQLite local e soberania localhost. O PDV v4 está em pré-lançamento e a prévia pública é a de 31/10/2026 (`v4.0.0-candidato-20261031`, Quarkus + Qute, commit `c343890`, 178.317.680 bytes, SHA-256 registrado acima); ela não substitui a versão anterior. A versão anterior é a tag `v3.2.12-free`, em manutenção de transição até 08/11/2026. O Gate E recusou o corte do GA em 29/10/2026 e a rota aprovada é uma `rc7` curta seguida de GA em data escrita; nenhuma tag `rc7` foi publicada. 08/11/2026 encerra a manutenção da 3.2.12 e não é a data de GA da v4.
+A vitrine em `docs/` segue a trilha Java 25 da matriz, com SQLite local e soberania localhost. O PDV v4 está publicada na `v4.1.0` (19/12/2026); a prévia pública de 31/10/2026 (`v4.0.0-candidato-20261031`, Quarkus + Qute, commit `c343890`, 178.317.680 bytes, SHA-256 registrado acima) fica no histórico e não substitui a versão anterior. A versão anterior é a tag `v3.2.12-free`, com manutenção de transição encerrada em 08/11/2026. O Gate E recusou o corte do GA em 29/10/2026 e a rota aprovada é uma `rc7` curta seguida de GA em data escrita; nenhuma tag `rc7` foi publicada. 08/11/2026 encerra a manutenção da 3.2.12 e não é a data de GA da v4.
 
 Notas da versão anterior: <https://pdv.caracore.com.br/wiki-release-v3-2-12-free.html>
 
@@ -151,7 +151,7 @@ Download e onboarding:
 | `docs/download.html` | Página de download da Degustação Free (Windows, Linux e macOS) |
 | `docs/pwa.html` | PWA da vitrine (não é o caixa) |
 | `docs/tecnologia.html` | Soluções e pilares técnicos |
-| `docs/versoes.html` | Versão anterior (3.2.12-free), PDV v4 em pré-lançamento (prévia de 31/10/2026) e histórico |
+| `docs/versoes.html` | Versão atual (v4.1.0), lançamento oficial v4.0.0, versão anterior (3.2.12-free) e histórico |
 | `docs/wiki-release-v3-2-12-free.html` | Notas da versão anterior Free |
 | `docs/wiki-release-v3-2-7-free.html` | Notas históricas da 3.2.7-free |
 | `docs/wiki-release-v3-2-6-free.html` | Notas históricas da 3.2.6-free |
