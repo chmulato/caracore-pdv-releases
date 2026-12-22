@@ -1,4 +1,4 @@
-const CACHE = "caracore-pdv-loja-v3";
+const CACHE = "caracore-pdv-loja-v4";
 const SHELL = [
   "./index.html",
   "./download.html",
